@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 364" width="344" height="364" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Connections recovered</title>
+  <desc id="description">Custom node from FormaGraph and the share of reference connections found in each set. 21 digital diagrams 73/81, 15 documents 42/42, 10 whiteboard photos 19/58.</desc>
+  <!-- Source: github.com/ocezao/formagraph • samples/guarded-store.svg, samples/guarded-store.fgnode, docs/evidence/benchmark.json at de88362f -->
+  <style>
+    .paper { fill: #f7f9fa; stroke: #d5dce2; }
+    .dot { fill: #c5cfd5; }
+    .wire { stroke: #65818d; }
+    .select { stroke: #198e79; }
+    .anchor { fill: #fff; stroke: #13836c; }
+    .rail { fill: #dfe6e8; }
+    .jade { fill: #12836b; }
+    .amber { fill: #c07e16; }
+    text { fill: #202c34; font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .title { font-size: 19px; font-weight: 650; letter-spacing: -.4px; }
+    .note { font-size: 13px; fill: #526371; }
+    .value, .file { font-family: ui-monospace, Consolas, "Liberation Mono", monospace; }
+    .value { font-weight: 600; font-size: 14px; }
+    .file { font-size: 13px; fill: #49616c; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #11191e; stroke: #303e46; }
+      .dot { fill: #33444e; }
+      .wire { stroke: #77939e; }
+      .select, .anchor { stroke: #7bdbc2; }
+      .anchor { fill: #182328; }
+      .rail { fill: #2b393f; }
+      .jade { fill: #68cfaf; }
+      .amber { fill: #f5be63; }
+      text { fill: #e8f0f3; }
+      .note, .file { fill: #a1b2bd; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle class="dot" cx="7" cy="7" r="1"/></pattern>
+    <clipPath id="board"><rect width="344" height="158"/></clipPath>
+    <clipPath id="trim"><rect x="1" y="1" width="342" height="362" rx="10"/></clipPath>
+  </defs>
+  <rect class="paper" x=".5" y=".5" width="343" height="363" rx="10"/>
+  <g clip-path="url(#trim)">
+    <rect width="344" height="158" fill="url(#grid)"/>
+    <g clip-path="url(#board)"><g transform="translate(60 -2) scale(.84)">
+      <path d="M-120 55H21Q33 55 33 67V98H68M204.2 117.2H243Q257 117.2 257 131Q257 145 271 145H390" class="wire" fill="none" stroke-width="1.7"/>
+      <path d="M50 93l6 5-6 5M233 112.2l6 5-6 5" class="wire" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="62" y="31" width="164" height="132" class="select" fill="none" stroke-dasharray="4 4"/>
+      <svg x="38" y="26" width="192" height="144" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" stroke="#1a3945" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+      <title>Guarded store</title>
+      <desc>A three-tier database with a shield and a check mark. Made for FormaGraph.</desc>
+      <defs>
+        <linearGradient id="enamel">
+          <stop offset="0" stop-color="#f4fffb"/>
+          <stop offset="1" stop-color="#abe9d4"/>
+        </linearGradient>
+      </defs>
+      <path fill="#29997f" d="M50 56 L233 56 L233 179 C233 220 50 220 50 179 Z"/>
+      <path fill="#66cdb2" d="M50 56 L233 56 L233 139 C233 180 50 180 50 139 Z"/>
+      <path fill="#b8efdb" d="M50 56 L233 56 L233 98 C233 139 50 139 50 98 Z"/>
+      <ellipse fill="url(#enamel)" cx="141.5" cy="56" rx="91.5" ry="31"/>
+      <ellipse fill="#52b79b" stroke-width="3.5" cx="141.5" cy="56" rx="62" ry="15"/>
+      <g stroke="#173845" stroke-width="6" fill="none">
+        <path d="M70 95 L78 98 M90 101 L97 103"/>
+        <path d="M70 136 L78 139 M90 142 L97 144"/>
+        <path d="M70 177 L78 180 M90 183 L97 185"/>
+      </g>
+      <path fill="#ffd477" d="M223 103 Q249 119 277 121 L277 152 Q277 201 223 222 Q169 201 169 152 L169 121 Q197 119 223 103 Z"/>
+      <path fill="#fff2ca" stroke-width="3" d="M223 121 Q245 132 261 134 L261 152 Q261 185 223 205 Q185 185 185 152 L185 134 Q201 132 223 121 Z"/>
+      <path fill="none" stroke="#17644f" stroke-width="10" d="M204 161 L218 174 L242 145"/>
+      <path fill="#ffd477" stroke-width="4" d="M265 34 Q267 57 287 58 Q267 61 265 83 Q262 61 242 58 Q262 57 265 34 Z"/>
+      <path fill="#ffffff" stroke-width="3" d="M292 20 Q293 32 304 34 Q293 35 292 47 Q290 35 279 34 Q290 32 292 20 Z"/>
+    </svg>
+      <g class="anchor" stroke-width="1.7">
+        <circle cx="68" cy="98" r="4.5"/><circle cx="204.2" cy="117.2" r="4.5"/>
+        <circle cx="123.2" cy="41" r="4.5"/><circle cx="111.2" cy="150.8" r="4.5"/>
+        <circle cx="171.2" cy="159.2" r="4.5"/>
+      </g>
+    </g></g>
+  </g>
+  <g transform="translate(20 165)">
+    <text class="title" y="22">Connections recovered</text>
+    <text class="note" y="42">46 files · before manual review</text>
+    <g transform="translate(0 60)">
+      <text y="12">21 digital diagrams</text>
+      <text class="value" x="304" y="12" text-anchor="end">73/81</text>
+      <rect class="rail" y="22" width="304" height="7" rx="3.5"/>
+      <rect class="jade" y="22" width="273.98" height="7" rx="3.5"/>
+    </g>
+    <g transform="translate(0 103)">
+      <text y="12">15 documents</text>
+      <text class="value" x="304" y="12" text-anchor="end">42/42</text>
+      <rect class="rail" y="22" width="304" height="7" rx="3.5"/>
+      <rect class="jade" y="22" width="304" height="7" rx="3.5"/>
+    </g>
+    <g transform="translate(0 146)">
+      <text y="12">10 whiteboard photos</text>
+      <text class="value" x="304" y="12" text-anchor="end">19/58</text>
+      <rect class="rail" y="22" width="304" height="7" rx="3.5"/>
+      <rect class="amber" y="22" width="99.59" height="7" rx="3.5"/>
+    </g>
+  </g>
+</svg>
